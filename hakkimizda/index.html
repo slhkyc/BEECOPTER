@@ -1,6 +1,16 @@
 <!DOCTYPE html><!--9qslcsa_n6w7DsaNW_l7b--><html lang="tr"><head><script src="/theme.js"></script>
 <meta charset="utf-8"><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="next-size-adjust" content=""/><title>BeeCopter | Prodüksiyon Hizmetleri, Teknik Servis ve Drone Satışı</title><meta name="description" content="BeeCopter — Profesyonel prodüksiyon hizmetleri, özel teknik servis ve drone satışı. Konya ve Türkiye genelinde hava çekimi, bakım ve tedarik hizmeti."/><meta name="author" content="BeeCopter"/><meta name="keywords" content="prodüksiyon hizmetleri,drone çekimi,teknik servis,DJI,drone satışı,BeeCopter,Konya,İHA"/><meta name="creator" content="BeeCopter"/><meta property="og:title" content="BeeCopter | Prodüksiyon Hizmetleri, Teknik Servis ve Drone Satışı"/><meta property="og:description" content="BeeCopter — Profesyonel prodüksiyon hizmetleri, özel teknik servis ve drone satışı. Konya ve Türkiye genelinde hava çekimi, bakım ve tedarik hizmeti."/><meta property="og:locale" content="tr_TR"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary"/><meta name="twitter:title" content="BeeCopter | Prodüksiyon Hizmetleri, Teknik Servis ve Drone Satışı"/><meta name="twitter:description" content="BeeCopter — Profesyonel prodüksiyon hizmetleri, özel teknik servis ve drone satışı. Konya ve Türkiye genelinde hava çekimi, bakım ve tedarik hizmeti."/><link rel="shortcut icon" href="/images/beecopter.png"/><link rel="icon" href="/favicon.ico?favicon.0b3bf435.ico" sizes="256x256" type="image/x-icon"/><link rel="icon" href="/images/beecopter.png"/><link rel="apple-touch-icon" href="/images/beecopter.png"/>
 <style>
+  #mobile-menu.active {
+    display: block;
+  }
+  #mobile-menu.active #mobile-menu-backdrop {
+    opacity: 1;
+  }
+  #mobile-menu.active #mobile-menu-content {
+    transform: translateX(0);
+  }
+
   #kurumsal-dropdown {
     position: absolute;
     top: 100%;
@@ -96,4 +106,52 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 </script>
 
+
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu" class="fixed inset-0 z-[100] hidden lg:hidden">
+    <div id="mobile-menu-backdrop" class="absolute inset-0 bg-zinc-950/60 backdrop-blur-sm transition-opacity duration-300 opacity-0"></div>
+    <div id="mobile-menu-content" class="absolute right-0 top-0 h-full w-[min(320px,85vw)] bg-white p-6 shadow-2xl transition-transform duration-300 translate-x-full">
+        <div class="flex items-center justify-between mb-8">
+            <img src="/assets/logo.png" alt="BeeCopter" class="h-8 w-auto">
+            <button id="mobile-menu-close" class="p-2 text-zinc-500 hover:bg-zinc-100 rounded-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+        </div>
+        <nav class="flex flex-col gap-2">
+            <p class="text-xs font-bold uppercase tracking-widest text-zinc-400 mb-2 px-2">Kurumsal</p>
+            <a href="/hakkimizda" class="flex items-center gap-3 rounded-xl px-3 py-3 text-zinc-800 transition-colors hover:bg-zinc-50">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-zinc-100 text-zinc-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+                </div>
+                <span class="font-medium">Hakkımızda</span>
+            </a>
+            <a href="/sss" class="flex items-center gap-3 rounded-xl px-3 py-3 text-zinc-800 transition-colors hover:bg-zinc-50">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-zinc-100 text-zinc-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-help-circle"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg>
+                </div>
+                <span class="font-medium">SSS</span>
+            </a>
+            <a href="/referanslar" class="flex items-center gap-3 rounded-xl px-3 py-3 text-zinc-800 transition-colors hover:bg-zinc-50">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-zinc-100 text-zinc-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                </div>
+                <span class="font-medium">Referanslar</span>
+            </a>
+            <hr class="my-2 border-zinc-100">
+            <a href="/hizmetler" class="flex items-center gap-3 rounded-xl px-3 py-3 text-zinc-800 transition-colors hover:bg-zinc-50">
+                <span class="font-medium">Hizmetler</span>
+            </a>
+            <a href="/yapilan-isler" class="flex items-center gap-3 rounded-xl px-3 py-3 text-zinc-800 transition-colors hover:bg-zinc-50">
+                <span class="font-medium">Yapılan İşler</span>
+            </a>
+            <a href="/store" class="flex items-center gap-3 rounded-xl px-3 py-3 text-zinc-800 transition-colors hover:bg-zinc-50">
+                <span class="font-medium">Store</span>
+            </a>
+            <a href="/teknik-servis" class="flex items-center gap-3 rounded-xl px-3 py-3 text-zinc-800 transition-colors hover:bg-zinc-50">
+                <span class="font-medium">Teknik Servis</span>
+            </a>
+            <a href="/iletisim" class="mt-6 flex items-center justify-center rounded-2xl bg-gradient-to-r from-[#c0392b] to-[#f39c12] py-4 text-white font-bold shadow-lg">İletişime Geç</a>
+        </nav>
+    </div>
+</div>
 </body></html>

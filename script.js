@@ -15,9 +15,29 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Mobile menu toggle logic
     const menuButton = document.querySelector('button[aria-label="Menüyü aç"]');
-    if (menuButton) {
-        menuButton.addEventListener('click', () => {
-            alert('Mobile menu clicked! (Replica mode: interaction simulated)');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const closeButton = document.getElementById('mobile-menu-close');
+    const backdrop = document.getElementById('mobile-menu-backdrop');
+
+    if (menuButton && mobileMenu) {
+        const toggleMenu = (show) => {
+            if (show) {
+                mobileMenu.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            } else {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        };
+
+        menuButton.addEventListener('click', () => toggleMenu(true));
+        if (closeButton) closeButton.addEventListener('click', () => toggleMenu(false));
+        if (backdrop) backdrop.addEventListener('click', () => toggleMenu(false));
+        
+        // Close menu when clicking on a link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => toggleMenu(false));
         });
     }
 
