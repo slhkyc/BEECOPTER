@@ -1,0 +1,145 @@
+/* Dark Mode Base Overrides */
+:root {
+  --dark-bg: #09090b;
+  --dark-surface: #18181b;
+  --dark-border: #27272a;
+  --dark-text-primary: #ffffff;
+  --dark-text-secondary: #a1a1aa;
+}
+
+html.dark {
+  background-color: var(--dark-bg);
+  color: var(--dark-text-primary);
+  color-scheme: dark;
+}
+
+html.dark body {
+  background-color: var(--dark-bg);
+}
+
+/* Background Overrides */
+html.dark .bg-white {
+  background-color: var(--dark-bg) !important;
+}
+
+html.dark .bg-zinc-50 {
+  background-color: var(--dark-surface) !important;
+}
+
+html.dark .bg-zinc-100 {
+  background-color: #27272a !important;
+}
+
+/* Text Overrides */
+html.dark .text-black {
+  color: var(--dark-text-primary) !important;
+}
+
+html.dark .text-zinc-900 {
+  color: var(--dark-text-primary) !important;
+}
+
+html.dark .text-zinc-800 {
+  color: #f4f4f5 !important;
+}
+
+html.dark .text-zinc-700 {
+  color: #e4e4e7 !important;
+}
+
+html.dark .text-zinc-600 {
+  color: #d4d4d8 !important;
+}
+
+html.dark .text-zinc-500 {
+  color: var(--dark-text-secondary) !important;
+}
+
+/* Border Overrides */
+html.dark .border-zinc-200 {
+  border-color: var(--dark-border) !important;
+}
+
+html.dark .border-zinc-300 {
+  border-color: #3f3f46 !important;
+}
+
+html.dark .ring-zinc-200\/60,
+html.dark .ring-zinc-200\/80 {
+  --tw-ring-color: rgba(39, 39, 42, 0.6) !important;
+}
+
+/* Card Overrides */
+html.dark .bg-zinc-50\/50 {
+  background-color: rgba(24, 24, 27, 0.5) !important;
+}
+
+html.dark .hover\:bg-white:hover {
+  background-color: #18181b !important;
+}
+
+/* Navigation Overrides */
+html.dark header nav {
+  background-color: rgba(24, 24, 27, 0.8) !important;
+  border-color: var(--dark-border) !important;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4), inset 0 0 0 1px rgba(255,255,255,0.1) !important;
+}
+
+html.dark #kurumsal-dropdown {
+  background-color: rgba(24, 24, 27, 0.98) !important;
+  border-color: var(--dark-border) !important;
+}
+
+html.dark .dropdown-title {
+  color: var(--dark-text-primary) !important;
+}
+
+html.dark .dropdown-desc {
+  color: var(--dark-text-secondary) !important;
+}
+
+html.dark .dropdown-item:hover {
+  background-color: rgba(39, 39, 42, 0.8) !important;
+}
+
+/* Logo Fix - Invert black logo to white in dark mode */
+html.dark nav img[alt="BeeCopter"],
+html.dark footer img[alt="BeeCopter"] {
+  filter: brightness(0) invert(1) !important;
+}
+
+/* Mobile Menu Fix */
+html.dark .mobile-menu-container {
+  background-color: var(--dark-bg) !important;
+}
+
+/* Button Fixes */
+html.dark .bg-white\/70 {
+  background-color: rgba(24, 24, 27, 0.7) !important;
+}
+
+/* Theme Toggle Button Styles */
+#theme-toggle {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+  color: #71717b;
+}
+
+html.dark #theme-toggle {
+  color: #f39c12;
+}
+
+#theme-toggle:hover {
+  background-color: rgba(0,0,0,0.05);
+}
+
+html.dark #theme-toggle:hover {
+  background-color: rgba(255,255,255,0.05);
+}
+
+#theme-toggle .moon-icon { display: block; }
+#theme-toggle .sun-icon { display: none; }
+
+html.dark #theme-toggle .moon-icon { display: none; }
+html.dark #theme-toggle .sun-icon { display: block; }
