@@ -30,6 +30,13 @@ html.dark .bg-zinc-100 {
   background-color: #27272a !important;
 }
 
+/* Product image backgrounds stay WHITE in dark mode */
+html.dark .product-item .bg-zinc-100,
+html.dark .aspect-\[4\/3\].bg-zinc-100,
+html.dark div[class*="aspect-"][class*="bg-zinc-100"] {
+  background-color: #ffffff !important;
+}
+
 /* Text Overrides */
 html.dark .text-black {
   color: var(--dark-text-primary) !important;
