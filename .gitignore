@@ -1,0 +1,6 @@
+*.py
+find_context.py
+revert_dji.py
+restore_referans_logos.py
+fix_mojibake.py
+# and others...
