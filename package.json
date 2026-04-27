@@ -1,0 +1,9 @@
+{
+  "name": "beecopter-replica",
+  "version": "1.0.0",
+  "description": "BeeCopter Static Site with Serverless Backend",
+  "main": "index.js",
+  "dependencies": {
+    "nodemailer": "^6.9.13"
+  }
+}
