@@ -1,11 +1,19 @@
 <!DOCTYPE html>
 <html lang="tr">
-<head><script src="/theme.js"></script>
+<head><script>
+(function(){
+  var t=localStorage.getItem('theme')||(window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+  if(t==='dark')document.documentElement.classList.add('dark');
+})();
+</script>
 <meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BeeCopter</title>
 <link rel="stylesheet" href="/style.css" type="text/css">
-<link rel="stylesheet" href="/dark-mode.css"></head><body class="plus_jakarta_sans_fb636716-module__uXs2WW__variable inter_7a96e6bf-module__tpOHzW__variable playfair_display_c6b51161-module__ertgvq__variable font-body antialiased overflow-x-hidden min-w-0"><div hidden=""><!--$--><!--/$--></div><div class="min-h-screen bg-white" ><header class="fixed left-0 right-0 top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-4" ><nav class="font-heading relative mx-auto flex max-w-7xl items-center justify-between gap-2 rounded-2xl bg-white/60 px-3 py-2.5 shadow-xl backdrop-blur-2xl backdrop-saturate-150 sm:gap-4 sm:px-6 sm:py-3" style="box-shadow: rgba(0, 0, 0, 0.1) 0px 8px 32px, rgba(255, 255, 255, 0.35) 0px 0px 0px 1px inset;"><div class="hidden flex-1 items-center gap-6 lg:flex"><button type="button" aria-expanded="false" aria-haspopup="true" class="flex items-center gap-1 text-sm font-medium text-zinc-800 transition-colors duration-200 hover:text-[#F39C12]">Kurumsal<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 transition-transform duration-200" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><a class="text-sm font-medium text-zinc-800 transition-colors duration-200 hover:text-[#F39C12]" href="/hizmetler">Hizmetler</a><a class="text-sm font-medium text-zinc-800 transition-colors duration-200 hover:text-[#F39C12]" href="/yapilan-isler">Yapılan İşler</a><a class="text-sm font-medium text-zinc-800 transition-colors duration-200 hover:text-[#F39C12]" href="/store">Store</a><a class="text-sm font-medium text-zinc-800 transition-colors duration-200 hover:text-[#F39C12]" href="/teknik-servis">Teknik Servis</a></div><div class="flex flex-1 justify-center lg:flex-none"><a class="relative flex items-center justify-center" href="/"><img alt="BeeCopter" width="140" height="44" decoding="async"  class="h-9 w-auto object-contain sm:h-10" data-old-srcset=">/assets/logo.png 1x, /assets/logo.png 2x" src="/assets/logo.png" style="color: transparent;"></a></div><div class="flex flex-1 items-center justify-end gap-3"><button id="theme-toggle" type="button" class="inline-flex items-center justify-center p-2 rounded-lg text-zinc-500 hover:bg-zinc-100 transition-colors" aria-label="Temayı Değiştir">
+</head><body class="plus_jakarta_sans_fb636716-module__uXs2WW__variable inter_7a96e6bf-module__tpOHzW__variable playfair_display_c6b51161-module__ertgvq__variable font-body antialiased overflow-x-hidden min-w-0"><div class="min-h-screen bg-white" ><header class="fixed left-0 right-0 top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-4" ><nav class="font-heading relative mx-auto flex max-w-7xl items-center justify-between gap-2 rounded-2xl bg-white/60 px-3 py-2.5 shadow-xl backdrop-blur-2xl backdrop-saturate-150 sm:gap-4 sm:px-6 sm:py-3" style="box-shadow: rgba(0, 0, 0, 0.1) 0px 8px 32px, rgba(255, 255, 255, 0.35) 0px 0px 0px 1px inset;"><div class="hidden flex-1 items-center gap-6 lg:flex"><button type="button" aria-expanded="false" aria-haspopup="true" class="flex items-center gap-1 text-sm font-medium text-zinc-800 transition-colors duration-200 hover:text-[#F39C12]">Kurumsal<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 transition-transform duration-200" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><a class="text-sm font-medium text-zinc-800 transition-colors duration-200 hover:text-[#F39C12]" href="/hizmetler">Hizmetler</a><a class="text-sm font-medium text-zinc-800 transition-colors duration-200 hover:text-[#F39C12]" href="/yapilan-isler">Yapılan İşler</a><a class="text-sm font-medium text-zinc-800 transition-colors duration-200 hover:text-[#F39C12]" href="/store">Store</a><a class="text-sm font-medium text-zinc-800 transition-colors duration-200 hover:text-[#F39C12]" href="/teknik-servis">Teknik Servis</a></div><div class="flex flex-1 justify-center lg:flex-none"><a class="relative flex items-center justify-center" href="/"><img alt="BeeCopter" width="140" height="44" decoding="async"  class="h-9 w-auto object-contain sm:h-10" data-old-srcset=">/assets/logo.png 1x, /assets/logo.png 2x" src="/assets/logo.webp" style="color: transparent;"></a></div><div class="flex flex-1 items-center justify-end gap-3"><button id="theme-toggle" type="button" class="inline-flex items-center justify-center p-2 rounded-lg text-zinc-500 hover:bg-zinc-100 transition-colors" aria-label="Temayı Değiştir">
   <svg class="sun-icon w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path></svg>
   <svg class="moon-icon w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
 </button><a class="hidden rounded-full px-5 py-2.5 text-sm font-bold text-white transition-all duration-300 hover:scale-105 hover:shadow-lg sm:inline-block" href="/iletisim" style="background: linear-gradient(135deg, rgb(192, 57, 43) 0%, rgb(211, 84, 0) 35%, rgb(230, 126, 34) 70%, rgb(243, 156, 18) 100%); box-shadow: rgba(211, 84, 0, 0.3) 0px 4px 14px;">İletişime Geç</a><button type="button" aria-label="Menüyü aç" class="min-h-[44px] min-w-[44px] rounded-lg p-2 text-zinc-800 transition-colors hover:bg-white/70 lg:hidden"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu h-6 w-6" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div>
@@ -99,7 +107,7 @@
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Air 3" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/AiR_3.jpg"></div>
+            <img alt="Air 3" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/AiR_3.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Drone</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Air 3</h3>
@@ -107,11 +115,10 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Air 3s" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/AiR_3S.jpeg"></div>
+            <img alt="Air 3s" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/AiR_3S.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Drone</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Air 3s</h3>
@@ -119,18 +126,16 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Avata 2" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/AVATA_2.jpg"></div>
+            <img alt="Avata 2" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/AVATA_2.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Drone</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Avata 2</h3>
         </div>
     </div>
 </div>
-
 
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
@@ -143,7 +148,6 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
@@ -155,11 +159,10 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Lito x1" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/LiTO_X1.jpg"></div>
+            <img alt="Lito x1" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/LiTO_X1.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Drone</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Lito x1</h3>
@@ -167,11 +170,10 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Matrice 4" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MATRiCE_4.jpg.png"></div>
+            <img alt="Matrice 4" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MATRiCE_4.jpg.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Drone</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Matrice 4</h3>
@@ -179,30 +181,16 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Mavic 3 enterprise" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MAViC_3_ENTERPRISE.png"></div>
+            <img alt="Mavic 3 enterprise" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MAViC_3_ENTERPRISE.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Drone</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Mavic 3 enterprise</h3>
         </div>
     </div>
 </div>
-
-
-<div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
-    <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
-        <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Mavic 3 pro" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MAViC_3_PRO.jpeg"></div>
-        <div class="p-5">
-            <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Drone</p>
-            <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Mavic 3 pro</h3>
-        </div>
-    </div>
-</div>
-
 
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
@@ -215,11 +203,21 @@
     </div>
 </div>
 
+<div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
+    <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
+        <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
+            <img alt="Mavic 3 pro" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MAViC_3_PRO.webp"></div>
+        <div class="p-5">
+            <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Drone</p>
+            <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Mavic 3 pro</h3>
+        </div>
+    </div>
+</div>
 
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Mavic 3" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MAViC_3.jpg"></div>
+            <img alt="Mavic 3" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MAViC_3.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Drone</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Mavic 3</h3>
@@ -227,11 +225,10 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Mavic 4 pro" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MAViC_4_PRO.jpg"></div>
+            <img alt="Mavic 4 pro" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MAViC_4_PRO.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Drone</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Mavic 4 pro</h3>
@@ -239,11 +236,10 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="aksesuar" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Mic 3" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MiC_3.jpg"></div>
+            <img alt="Mic 3" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MiC_3.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Aksesuar</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Mic 3</h3>
@@ -251,11 +247,10 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Mic mini" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MiC_MiNi.jpg"></div>
+            <img alt="Mic mini" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MiC_MiNi.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Drone</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Mic mini</h3>
@@ -263,18 +258,16 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Mini 4 pro" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MiNi_4_PRO.jpg"></div>
+            <img alt="Mini 4 pro" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/MiNi_4_PRO.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Drone</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Mini 4 pro</h3>
         </div>
     </div>
 </div>
-
 
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
@@ -287,11 +280,10 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Neo 2" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/NEO_2.jpg"></div>
+            <img alt="Neo 2" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/NEO_2.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Drone</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Neo 2</h3>
@@ -299,11 +291,10 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="kamera" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Osmo 360" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/OSMO_360.jpg"></div>
+            <img alt="Osmo 360" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/OSMO_360.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Kamera</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Osmo 360</h3>
@@ -311,18 +302,16 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="kamera" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Osmo action 5" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/OSMO_ACTiON_5.jpg"></div>
+            <img alt="Osmo action 5" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/OSMO_ACTiON_5.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Kamera</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Osmo action 5</h3>
         </div>
     </div>
 </div>
-
 
 <div class="product-item hidden-product" data-category="kamera" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
@@ -335,7 +324,6 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="kamera" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
@@ -347,11 +335,10 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="drone" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Dji-mini-4k-fly-more-combo-dji-mini-serisi-dji-89835-24-o" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/dji-mini-4k-fly-more-combo-dji-mini-serisi-dji-89835-24-O.jpg"></div>
+            <img alt="Dji-mini-4k-fly-more-combo-dji-mini-serisi-dji-89835-24-o" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/dji-mini-4k-fly-more-combo-dji-mini-serisi-dji-89835-24-O.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Drone</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Mini 4K</h3>
@@ -359,11 +346,10 @@
     </div>
 </div>
 
-
 <div class="product-item hidden-product" data-category="gimbal" style="display: none; opacity: 0; transform: translateY(10px); transition: all 0.3s ease;">
     <div class="group block overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-shadow hover:shadow-lg">
         <div class="relative aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-4">
-            <img alt="Dji-rs-5-combo" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/dji-rs-5-combo.png"></div>
+            <img alt="Dji-rs-5-combo" loading="lazy" decoding="async" class="object-contain" style="height: 100%; width: 100%; object-fit: contain; color: transparent;" src="/assets/store/dji-rs-5-combo.webp"></div>
         <div class="p-5">
             <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">Gimbal</p>
             <h3 class="font-heading mt-1.5 text-lg font-bold text-black">Rs 5</h3>
@@ -371,10 +357,7 @@
     </div>
 </div>
 
-</div><div class="mt-12 text-center" id="load-more-container" style="display: none;"><button id="load-more-btn" type="button" class="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-8 py-3.5 text-sm font-bold text-black transition-all hover:border-black hover:shadow-lg">Daha fazla ürün yükle<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button></div></div></section><section class="py-16 sm:py-24 lg:py-32"><div class="mx-auto max-w-6xl px-4 sm:px-6"><div class="relative overflow-hidden rounded-3xl bg-zinc-950 px-5 py-12 sm:px-16 sm:py-20" ><div class="absolute -right-20 -top-20 h-60 w-60 rounded-full bg-[#F39C12]/20 blur-[80px]"></div><div class="absolute -bottom-20 -left-20 h-60 w-60 rounded-full bg-[#F39C12]/10 blur-[80px]"></div><div class="relative grid items-center gap-8 lg:grid-cols-2"><div><h2 class="font-heading-serif text-3xl font-bold text-white sm:text-4xl">Özel sipariş veya toplu alım</h2><p class="font-body mt-4 text-zinc-400">Fiyat teklifi ve tedarik süresi için iletişime geçin.</p></div><div class="flex flex-col gap-4 sm:flex-row lg:justify-end"><a class="inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold text-white transition-all hover:scale-105" href="/iletisim" style="background: linear-gradient(135deg, rgb(192, 57, 43) 0%, rgb(211, 84, 0) 35%, rgb(230, 126, 34) 70%, rgb(243, 156, 18) 100%); box-shadow: rgba(211, 84, 0, 0.35) 0px 4px 20px;">İletişime Geç<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-4 w-4" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="tel:+903322902823" class="inline-flex items-center justify-center rounded-full border border-zinc-700 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:border-zinc-600 hover:bg-zinc-800/50">0332 290 28 23</a></div></div></div></div></section><footer class="min-h-[280px] animate-pulse bg-zinc-950" aria-hidden="true"></footer></div><!--$--><!--/$--><next-route-announcer style="position: absolute;"></next-route-announcer><script src="/script.js"></script>
-
-
-
+</div><div class="mt-12 text-center" id="load-more-container" style="display: none;"><button id="load-more-btn" type="button" class="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-8 py-3.5 text-sm font-bold text-black transition-all hover:border-black hover:shadow-lg">Daha fazla ürün yükle<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button></div></div></section><section class="py-16 sm:py-24 lg:py-32"><div class="mx-auto max-w-6xl px-4 sm:px-6"><div class="relative overflow-hidden rounded-3xl bg-zinc-950 px-5 py-12 sm:px-16 sm:py-20" ><div class="absolute -right-20 -top-20 h-60 w-60 rounded-full bg-[#F39C12]/20 blur-[80px]"></div><div class="absolute -bottom-20 -left-20 h-60 w-60 rounded-full bg-[#F39C12]/10 blur-[80px]"></div><div class="relative grid items-center gap-8 lg:grid-cols-2"><div><h2 class="font-heading-serif text-3xl font-bold text-white sm:text-4xl">Özel sipariş veya toplu alım</h2><p class="font-body mt-4 text-zinc-400">Fiyat teklifi ve tedarik süresi için iletişime geçin.</p></div><div class="flex flex-col gap-4 sm:flex-row lg:justify-end"><a class="inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold text-white transition-all hover:scale-105" href="/iletisim" style="background: linear-gradient(135deg, rgb(192, 57, 43) 0%, rgb(211, 84, 0) 35%, rgb(230, 126, 34) 70%, rgb(243, 156, 18) 100%); box-shadow: rgba(211, 84, 0, 0.35) 0px 4px 20px;">İletişime Geç<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-4 w-4" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="tel:+903322902823" class="inline-flex items-center justify-center rounded-full border border-zinc-700 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:border-zinc-600 hover:bg-zinc-800/50">0332 290 28 23</a></div></div></div></div></section></div><next-route-announcer style="position: absolute;"></next-route-announcer><script src="/script.js" defer></script>
 
 <script>
 document.addEventListener('DOMContentLoaded', () => {
@@ -462,14 +445,12 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 </script>
 
-
-
 <!-- Mobile Menu Overlay -->
 <div id="mobile-menu" class="fixed inset-0 z-[100] hidden lg:hidden">
     <div id="mobile-menu-backdrop" class="absolute inset-0 bg-zinc-950/60 backdrop-blur-sm transition-opacity duration-300 opacity-0"></div>
     <div id="mobile-menu-content" class="absolute right-0 top-0 h-full w-[min(320px,85vw)] bg-white p-6 shadow-2xl transition-transform duration-300 translate-x-full">
         <div class="flex items-center justify-between mb-8">
-            <img src="/assets/logo.png" alt="BeeCopter" class="h-8 w-auto">
+            <img src="/assets/logo.webp" alt="BeeCopter" class="h-8 w-auto">
             <button id="mobile-menu-close" class="p-2 text-zinc-500 hover:bg-zinc-100 rounded-lg">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
             </button>

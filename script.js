@@ -86,4 +86,13 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }
+
+    // Theme toggle logic
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', () => {
+            const isDark = document.documentElement.classList.toggle('dark');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        });
+    }
 });
