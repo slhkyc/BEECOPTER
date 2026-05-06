@@ -1,0 +1,89 @@
+/* ==========================================================================
+   BeeCopter Modern UI Overrides
+   ========================================================================== */
+
+/* 1. Global Typography */
+body {
+    font-family: 'Inter', sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading-serif, .font-heading {
+    font-family: 'Outfit', sans-serif !important;
+}
+
+/* 2. Advanced Glassmorphism */
+.glass-nav {
+    background: rgba(255, 255, 255, 0.4) !important;
+    backdrop-filter: blur(20px) saturate(180%) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(180%) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3) !important;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05) !important;
+}
+
+.dark .glass-nav {
+    background: rgba(10, 10, 10, 0.6) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+/* 3. Dynamic Button Gradients & Hover Effects */
+.btn-primary-dynamic {
+    background-size: 200% auto !important;
+    background-image: linear-gradient(to right, #f12711 0%, #f5af19  51%, #f12711  100%) !important;
+    transition: 0.5s !important;
+}
+
+.btn-primary-dynamic:hover {
+    background-position: right center !important;
+    color: #fff !important;
+    transform: translateY(-2px) scale(1.02) !important;
+    box-shadow: 0 10px 25px rgba(243, 156, 18, 0.4) !important;
+}
+
+/* 4. Enhanced Card Hovers (For Services & About) */
+.service-card-dynamic {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+    transform-origin: center center;
+}
+
+.service-card-dynamic:hover {
+    transform: translateY(-10px) scale(1.03) !important;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1) !important;
+    border-color: rgba(243, 156, 18, 0.5) !important;
+}
+
+.service-card-dynamic:hover img {
+    transform: scale(1.1) rotate(1deg) !important;
+}
+
+.dark .service-card-dynamic:hover {
+    box-shadow: 0 20px 40px rgba(243, 156, 18, 0.15) !important;
+}
+
+/* 5. Custom Scrollbar for a sleek look */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+}
+.dark ::-webkit-scrollbar-track {
+    background: #121212; 
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1; 
+    border-radius: 4px;
+}
+.dark ::-webkit-scrollbar-thumb {
+    background: #333; 
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #F39C12; 
+}
+
+/* Fix for dark mode text colors that might get lost with new fonts */
+.dark h1, .dark h2, .dark h3 {
+    color: #f8fafc !important;
+}
+.dark p {
+    color: #cbd5e1 !important;
+}
