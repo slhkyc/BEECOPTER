@@ -189,12 +189,11 @@
     });
   }
 </script>
-<script> bloğunu, iletisim/index.html'in EN ALTINA, </body> etiketinin hemen
-          ÜSTÜNE yapıştırın.
-          Formunuz JavaScript ile gönderildiği için tarayıcının "required" kontrolü atlanabilir;
-          bu kod, kutu işaretlenmeden formun gönderilmesini her durumda engeller.
-          (Mevcut form gönderme kodunuza dokunmanız gerekmez.)
--->
+<script id="urunOnDoldur">
+(function(){try{var u=new URLSearchParams(location.search).get('urun');if(!u)return;u=u.slice(0,80);
+var s=document.getElementById('service');if(s)s.value='store';
+var m=document.getElementById('message');if(m&&!m.value)m.value='Merhaba, '+u+' için fiyat ve stok bilgisi almak istiyorum.';}catch(e){}})();
+</script>
 <script>
   document.addEventListener('submit', function (e) {
     if (e.target && e.target.id === 'contactForm') {
