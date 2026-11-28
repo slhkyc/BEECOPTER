@@ -5,7 +5,7 @@ export default async function handler(req, res) {
     return res.status(405).json({ message: 'Method Not Allowed' });
   }
 
-  const { name, phone, email, service, message } = req.body;
+  const { name, phone, email, service, message, kvkk_onay } = req.body;
 
   if (!name || !email || !message) {
     return res.status(400).json({ message: 'Lütfen zorunlu alanları doldurun.' });
@@ -34,6 +34,7 @@ export default async function handler(req, res) {
 Telefon: ${phone || 'Belirtilmedi'}
 E-posta: ${email}
 Hizmet Türü: ${service || 'Belirtilmedi'}
+KVKK Onayı: ${kvkk_onay === 'evet' ? 'Evet' : 'Hayır'}
 
 Mesaj:
 ${message}
@@ -44,6 +45,7 @@ ${message}
         <p><strong>Telefon:</strong> ${phone || 'Belirtilmedi'}</p>
         <p><strong>E-posta:</strong> ${email}</p>
         <p><strong>Hizmet Türü:</strong> ${service || 'Belirtilmedi'}</p>
+        <p><strong>KVKK Onayı:</strong> ${kvkk_onay === 'evet' ? 'Evet' : 'Hayır'}</p>
         <hr/>
         <p><strong>Mesaj:</strong></p>
         <p>${message.replace(/\n/g, '<br>')}</p>
